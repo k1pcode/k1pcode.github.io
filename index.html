@@ -3,199 +3,208 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10110f" />
     <meta
       name="description"
-      content="Portfolio of kipkosken, a full-stack developer based in Nairobi."
+      content="kipkosken — full-stack developer in Nairobi, building thoughtful digital experiences."
     />
-    <title>kipkosken — Full-Stack Developer</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%23171816%22/><text x=%2250%22 y=%2265%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2254%22 fill=%22%23f2f1ec%22>K</text></svg>" />
+    <title>kipkosken — Developer workspace</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2310110f%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-family=%22monospace%22 font-size=%2260%22 fill=%22%23c8f169%22>k</text></svg>"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;450;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="page-shell">
-      <header class="nav" aria-label="Primary navigation">
-        <a class="brand" href="#" aria-label="kipkosken home">
-          <span class="brand-mark">K</span>
-          <span>kipkosken</span>
-        </a>
-        <nav class="nav-links">
-          <a class="active" href="#work">Work</a>
-          <a href="#stack">Stack</a>
-          <a href="#about">About</a>
-        </nav>
-        <a class="nav-contact" href="mailto:hello@kipkosken.dev">
-          Let’s talk
-          <span aria-hidden="true">↗</span>
-        </a>
-      </header>
+    <div class="scanlines" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="kipkosken home">
+        <span class="wordmark-icon">k.</span>
+        <span>kipkosken<span class="wordmark-suffix">.dev</span></span>
+      </a>
+      <div class="topbar-center"><span class="status-light"></span> PERSONAL WORKSPACE <span class="topbar-divider">/</span> NAIROBI, KE</div>
+      <div class="topbar-actions">
+        <a class="top-link" href="#projects">Projects <span>01</span></a>
+        <button class="theme-button" type="button" aria-label="Switch color theme">
+          <span class="theme-icon">◐</span><span class="theme-label">Theme</span>
+        </button>
+      </div>
+    </header>
 
-      <main>
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow"><span></span> Available for opportunities</p>
-            <h1 id="hero-title">
-              I build digital products
-              <span>that feel effortless.</span>
-            </h1>
-            <p class="hero-intro">
-              Full-stack developer crafting reliable apps, thoughtful interfaces,
-              and accessible experiences from Nairobi, Kenya.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#work">View my work <span>↘</span></a>
-              <a class="button button-secondary" href="https://github.com/k1pcode" target="_blank" rel="noreferrer">
-                GitHub <span>↗</span>
-              </a>
-            </div>
-          </div>
+    <main id="home">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-overline"><span>WELCOME TO MY CORNER OF THE INTERNET</span><span class="live-clock" id="local-time">NBO / EAT</span></div>
+        <h1 id="intro-title">A developer,<br />in <span>his element.</span><i class="cursor" aria-hidden="true"></i></h1>
+        <p class="intro-copy">
+          I’m kipkosken — a full-stack developer in Nairobi, Kenya. I like
+          building useful things, exploring new ideas, and making technology
+          feel a little more human.
+        </p>
+        <a class="scroll-hint" href="#workspace"><span class="scroll-line"></span> SCROLL TO EXPLORE <span>↓</span></a>
+      </section>
 
-          <div class="hero-portrait" aria-label="Developer portrait">
-            <div class="portrait-grid"></div>
-            <img
-              src="https://avatars.githubusercontent.com/u/127076031?v=4"
-              alt="Portrait of kipkosken"
-            />
-            <div class="portrait-status">
-              <span class="status-dot"></span>
-              Nairobi, KE
-            </div>
-            <div class="portrait-code" aria-hidden="true">
-              <span>01</span>
-              <code>build(idea).ship();</code>
-            </div>
-          </div>
-        </section>
+      <section class="workspace" id="workspace" aria-label="Interactive developer workspace">
+        <div class="window-bar">
+          <div class="window-traffic" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="window-path"><span>⌂</span> kipkosken <span class="path-slash">/</span> workspace</div>
+          <div class="window-meta"><span class="window-live"></span> SESSION ACTIVE</div>
+        </div>
 
-        <section class="work" id="work" aria-labelledby="work-title">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">01 / Selected work</p>
-              <h2 id="work-title">Projects</h2>
-            </div>
-            <p>Built for real people<br />and real problems.</p>
-          </div>
+        <div class="workspace-layout">
+          <aside class="file-rail" aria-label="Workspace sections">
+            <div class="rail-avatar">k<span>.</span></div>
+            <span class="rail-caption">EXPLORER</span>
+            <a class="rail-item is-current" href="#about" aria-label="About"><span>⌘</span><small>ABOUT</small></a>
+            <a class="rail-item" href="#projects" aria-label="Projects"><span>▤</span><small>WORK</small></a>
+            <a class="rail-item" href="#stack" aria-label="Toolkit"><span>⌬</span><small>STACK</small></a>
+            <div class="rail-bottom"><span class="rail-branch">⎇</span><small>MAIN</small></div>
+          </aside>
 
-          <article class="featured-project">
-            <div class="project-preview" aria-label="MusicSense app preview">
-              <div class="preview-toolbar">
-                <div class="preview-dots"><span></span><span></span><span></span></div>
-                <span>MusicSense / Live session</span>
-              </div>
-              <div class="app-screen">
-                <aside class="app-sidebar">
-                  <div class="mini-logo">M</div>
-                  <span class="side-icon active">⌂</span>
-                  <span class="side-icon">◉</span>
-                  <span class="side-icon">♫</span>
-                  <span class="side-icon">◎</span>
-                </aside>
-                <div class="app-content">
-                  <div class="app-header">
-                    <div>
-                      <p>NOW ANALYZING</p>
-                      <h3>Midnight Audio</h3>
-                    </div>
-                    <div class="live-pill"><span></span> Live</div>
-                  </div>
-                  <div class="visualizer">
-                    <div class="orb orb-one"></div>
-                    <div class="orb orb-two"></div>
-                    <div class="waveform">
-                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-                    </div>
-                  </div>
-                  <div class="classification">
-                    <div>
-                      <span>Detected genre</span>
-                      <strong>Alternative R&amp;B</strong>
-                    </div>
-                    <div class="confidence">
-                      <span>Confidence</span>
-                      <strong>94%</strong>
-                    </div>
-                  </div>
-                  <div class="assistant-card">
-                    <div class="assistant-icon">✦</div>
-                    <div>
-                      <span>Smart assistant</span>
-                      <p>Warm synths, soft vocals, and a steady rhythm detected.</p>
-                    </div>
-                  </div>
+          <div class="workspace-content">
+            <div class="editor-tabs">
+              <a class="editor-tab active-tab" href="#about"><span class="file-glyph">◈</span> about.md <span class="tab-close">×</span></a>
+              <a class="editor-tab" href="#projects"><span class="project-glyph">▣</span> projects.json</a>
+              <span class="editor-tab-spacer"></span>
+              <span class="editor-actions">⌕ <span>⋯</span></span>
+            </div>
+
+            <div class="editor-area" id="about">
+              <div class="editor-ruler"><span>~/workspace/about.md</span><span>MARKDOWN</span></div>
+              <div class="code-document">
+                <div class="line-numbers" aria-hidden="true">01<br />02<br />03<br />04<br />05<br />06<br />07<br />08<br />09<br />10<br />11<br />12<br />13</div>
+                <div class="document-copy">
+                  <p><span class="syntax-comment"># Hey, I’m kipkosken.</span></p>
+                  <p><span class="syntax-muted">A</span> <span class="syntax-keyword">full-stack developer</span> based in</p>
+                  <p><span class="syntax-string">Nairobi, Kenya</span><span class="syntax-muted">.</span></p>
+                  <p class="code-gap"></p>
+                  <p>I build thoughtful digital experiences and</p>
+                  <p>enjoy turning interesting problems into</p>
+                  <p>useful, working software.</p>
+                  <p class="code-gap"></p>
+                  <p><span class="syntax-muted">Currently exploring:</span></p>
+                  <p><span class="syntax-keyword">AI</span><span class="syntax-muted">, </span><span class="syntax-string">accessibility</span><span class="syntax-muted">, and the space</span></p>
+                  <p><span class="syntax-muted">where sound meets software.</span><i class="inline-cursor" aria-hidden="true"></i></p>
+                  <p class="code-gap"></p>
+                  <p><a class="doc-link" href="#projects">→ See what I’m building</a></p>
                 </div>
               </div>
+              <div class="editor-footer"><span>Ln 1, Col 1</span><span>UTF-8&nbsp;&nbsp; · &nbsp;&nbsp;LF</span><span>◉&nbsp; Markdown</span></div>
             </div>
-            <div class="project-info">
-              <p class="project-number">01</p>
-              <div class="project-tags">
-                <span>AI / ML</span>
-                <span>Accessibility</span>
-                <span>Full Stack</span>
+
+            <section class="terminal" aria-label="Interactive terminal">
+              <div class="terminal-heading"><span><i></i> TERMINAL</span><span class="terminal-controls">⌃ &nbsp; · &nbsp; ×</span></div>
+              <div class="terminal-output" id="terminal-output" aria-live="polite">
+                <p class="terminal-line"><span class="prompt-mark">❯</span> <span class="command-echo">whoami</span></p>
+                <p class="terminal-result">kipkosken <span class="result-muted">— full-stack developer / Nairobi</span></p>
+                <p class="terminal-line"><span class="prompt-mark">❯</span> <span class="command-echo">help</span></p>
+                <p class="terminal-result result-muted">Try <span class="syntax-string">projects</span>, <span class="syntax-string">about</span>, <span class="syntax-string">stack</span>, or <span class="syntax-string">theme</span>.</p>
               </div>
-              <h3>Music Genre Classifier<br />&amp; Smart Assistant</h3>
-              <p class="project-description">
-                An intelligent listening experience that identifies music genres
-                and translates sound into clear, accessible visual and text cues
-                for people who are deaf or hard of hearing.
-              </p>
-              <div class="project-meta">
-                <div><span>Role</span><strong>Product Developer</strong></div>
-                <div><span>Focus</span><strong>AI &amp; Accessibility</strong></div>
-              </div>
-              <a class="project-link" href="https://github.com/k1pcode" target="_blank" rel="noreferrer">
-                View project <span>↗</span>
-              </a>
+              <form class="terminal-form" id="terminal-form">
+                <label class="prompt-mark" for="terminal-input">❯</label>
+                <input id="terminal-input" name="command" type="text" autocomplete="off" spellcheck="false" aria-label="Enter a terminal command" placeholder="type a command..." />
+                <span class="terminal-shortcut">ENTER ↵</span>
+              </form>
+            </section>
+          </div>
+
+          <aside class="inspector">
+            <div class="inspector-heading"><span>QUICK LOOK</span><span>⋯</span></div>
+            <div class="inspector-block">
+              <span class="inspector-label">STATUS</span>
+              <div class="availability"><i></i> OPEN TO OPPORTUNITIES</div>
             </div>
-          </article>
-        </section>
-
-        <section class="stack" id="stack" aria-labelledby="stack-title">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">02 / Toolkit</p>
-              <h2 id="stack-title">My stack</h2>
+            <div class="inspector-block">
+              <span class="inspector-label">LOCATION</span>
+              <p class="inspector-value">Nairobi, Kenya <span>↗</span></p>
+              <p class="inspector-sub">East Africa Time · UTC+3</p>
             </div>
-          </div>
-          <div class="stack-grid">
-            <div class="stack-item"><span>01</span><strong>Frontend</strong><p>JavaScript · React · HTML · CSS</p></div>
-            <div class="stack-item"><span>02</span><strong>Backend</strong><p>Python · APIs · Databases</p></div>
-            <div class="stack-item"><span>03</span><strong>AI &amp; Data</strong><p>Machine learning · Audio analysis</p></div>
-            <div class="stack-item"><span>04</span><strong>Workflow</strong><p>Git · GitHub · Linux</p></div>
-          </div>
-        </section>
-
-        <section class="about" id="about" aria-labelledby="about-title">
-          <div class="about-label">
-            <p class="section-kicker">03 / About</p>
-          </div>
-          <div class="about-copy">
-            <h2 id="about-title">I turn complex ideas into simple, useful products.</h2>
-            <p>
-              I’m kipkosken, a full-stack developer based in Nairobi. I enjoy
-              working across the stack—from clean interfaces to intelligent
-              systems—and care deeply about building for people with real needs.
-            </p>
-          </div>
-        </section>
-      </main>
-
-      <footer>
-        <div>
-          <p class="footer-kicker">Have a project in mind?</p>
-          <h2>Let’s build something <span>great.</span></h2>
+            <div class="inspector-block">
+              <span class="inspector-label">CURRENT FOCUS</span>
+              <div class="focus-chip"><span>♫</span> Sound &amp; accessibility</div>
+              <div class="focus-chip"><span>⌘</span> Full-stack development</div>
+            </div>
+            <div class="inspector-block inspector-links">
+              <span class="inspector-label">FIND ME ELSEWHERE</span>
+              <a href="https://github.com/k1pcode" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+              <a href="mailto:hello@kipkosken.dev">Email <span>↗</span></a>
+            </div>
+            <div class="inspector-art" aria-hidden="true">
+              <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+              <div class="art-core">K<span>.</span></div>
+              <span class="art-coord">01°17′S<br />36°49′E</span>
+            </div>
+          </aside>
         </div>
-        <a class="footer-contact" href="mailto:hello@kipkosken.dev">
-          <span>Get in touch</span>
-          <b>↗</b>
-        </a>
+        <div class="statusbar"><span><i></i> Ready</span><span>⌥K&nbsp; COMMANDS</span><span>THEME: <b id="theme-name">MOSS</b></span><span>NO BUILD ERRORS (YET)</span></div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-topline"><span>01 — SELECTED PROJECT</span><span>HAND-PICKED / IN PROGRESS</span></div>
+        <div class="section-title-row">
+          <h2 id="projects-title">Things I’m<br /><span>working on.</span></h2>
+          <p>One idea at a time.<br />Built with purpose.</p>
+        </div>
+
+        <article class="project-card">
+          <div class="project-visual">
+            <div class="project-visual-top"><span>PROJECT_001</span><span>CONCEPT / ACCESSIBILITY</span></div>
+            <div class="signal-stage" aria-label="Abstract sound visualization">
+              <div class="signal-rings"><i></i><i></i><i></i><i></i></div>
+              <div class="signal-core"><span>♫</span></div>
+              <div class="signal-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="signal-caption">SOUND → MEANING</div>
+            </div>
+            <div class="audio-readout"><span><i></i> LISTENING FOR PATTERNS</span><span>● ● ● ● ● ● ● ● ● ● ● ●</span></div>
+          </div>
+          <div class="project-details">
+            <div class="project-details-top"><span class="project-index">01 / 01</span><span class="project-status"><i></i> PERSONAL PROJECT</span></div>
+            <h3>Music, made<br /><em>more accessible.</em></h3>
+            <p class="project-description">
+              A music genre classifier and smart assistant designed with deaf
+              and hard-of-hearing listeners in mind. Exploring how sound can
+              become information you can see and understand.
+            </p>
+            <div class="project-capabilities">
+              <span>GENRE CLASSIFICATION</span><span>SMART ASSISTANT</span><span>ACCESSIBILITY</span>
+            </div>
+            <div class="project-footer">
+              <div class="project-footer-note"><span>BUILT BY</span><strong>kipkosken</strong></div>
+              <a class="project-cta" href="https://github.com/k1pcode" target="_blank" rel="noreferrer">EXPLORE ON GITHUB <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+        <div class="project-pagination"><span class="pagination-current">01</span><span class="pagination-track"><i></i></span><span>01</span><span class="pagination-note">ONE PROJECT. BUILT WITH INTENTION.</span></div>
+      </section>
+
+      <section class="stack-section" id="stack" aria-labelledby="stack-title">
+        <div class="section-topline"><span>02 — TOOLKIT</span><span>TOOLS ARE JUST THE START</span></div>
+        <div class="stack-layout">
+          <h2 id="stack-title">A few things<br />in my <span>toolbox.</span></h2>
+          <div class="stack-list">
+            <div><span class="stack-num">01</span><strong>Frontend</strong><span>Interfaces, interaction, details</span><small>HTML&nbsp; / &nbsp;CSS&nbsp; / &nbsp;JavaScript</small></div>
+            <div><span class="stack-num">02</span><strong>Backend</strong><span>Logic, APIs, connected systems</span><small>Full-stack development</small></div>
+            <div><span class="stack-num">03</span><strong>Exploring</strong><span>Sound, intelligence, inclusion</span><small>AI&nbsp; / &nbsp;Accessibility</small></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-topline"><span>END OF TRANSMISSION</span><a href="#home">BACK TO TOP ↑</a></div>
+        <div class="footer-main">
+          <div><p>Have an idea or just want to say hi?</p><h2>Let’s make<br /><span>something matter.</span></h2></div>
+          <a class="footer-mail" href="mailto:hello@kipkosken.dev">GET IN TOUCH <span>↗</span></a>
+        </div>
+        <div class="footer-bottom"><span>© <span id="year"></span> KIPKOSKEN</span><span>DESIGNED &amp; BUILT WITH CURIOSITY</span><a href="https://github.com/k1pcode" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
       </footer>
-    </div>
+    </main>
     <script src="./script.js"></script>
   </body>
 </html>
