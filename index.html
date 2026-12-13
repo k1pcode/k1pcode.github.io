@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of kipkosken, a full-stack developer based in Nairobi."
+    />
+    <title>kipkosken — Full-Stack Developer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2250%22 fill=%22%23171816%22/><text x=%2250%22 y=%2265%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2254%22 fill=%22%23f2f1ec%22>K</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="kipkosken home">
+          <span class="brand-mark">K</span>
+          <span>kipkosken</span>
+        </a>
+        <nav class="nav-links">
+          <a class="active" href="#work">Work</a>
+          <a href="#stack">Stack</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="nav-contact" href="mailto:hello@kipkosken.dev">
+          Let’s talk
+          <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Available for opportunities</p>
+            <h1 id="hero-title">
+              I build digital products
+              <span>that feel effortless.</span>
+            </h1>
+            <p class="hero-intro">
+              Full-stack developer crafting reliable apps, thoughtful interfaces,
+              and accessible experiences from Nairobi, Kenya.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">View my work <span>↘</span></a>
+              <a class="button button-secondary" href="https://github.com/k1pcode" target="_blank" rel="noreferrer">
+                GitHub <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-portrait" aria-label="Developer portrait">
+            <div class="portrait-grid"></div>
+            <img
+              src="https://avatars.githubusercontent.com/u/127076031?v=4"
+              alt="Portrait of kipkosken"
+            />
+            <div class="portrait-status">
+              <span class="status-dot"></span>
+              Nairobi, KE
+            </div>
+            <div class="portrait-code" aria-hidden="true">
+              <span>01</span>
+              <code>build(idea).ship();</code>
+            </div>
+          </div>
+        </section>
+
+        <section class="work" id="work" aria-labelledby="work-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">01 / Selected work</p>
+              <h2 id="work-title">Projects</h2>
+            </div>
+            <p>Built for real people<br />and real problems.</p>
+          </div>
+
+          <article class="featured-project">
+            <div class="project-preview" aria-label="MusicSense app preview">
+              <div class="preview-toolbar">
+                <div class="preview-dots"><span></span><span></span><span></span></div>
+                <span>MusicSense / Live session</span>
+              </div>
+              <div class="app-screen">
+                <aside class="app-sidebar">
+                  <div class="mini-logo">M</div>
+                  <span class="side-icon active">⌂</span>
+                  <span class="side-icon">◉</span>
+                  <span class="side-icon">♫</span>
+                  <span class="side-icon">◎</span>
+                </aside>
+                <div class="app-content">
+                  <div class="app-header">
+                    <div>
+                      <p>NOW ANALYZING</p>
+                      <h3>Midnight Audio</h3>
+                    </div>
+                    <div class="live-pill"><span></span> Live</div>
+                  </div>
+                  <div class="visualizer">
+                    <div class="orb orb-one"></div>
+                    <div class="orb orb-two"></div>
+                    <div class="waveform">
+                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                  </div>
+                  <div class="classification">
+                    <div>
+                      <span>Detected genre</span>
+                      <strong>Alternative R&amp;B</strong>
+                    </div>
+                    <div class="confidence">
+                      <span>Confidence</span>
+                      <strong>94%</strong>
+                    </div>
+                  </div>
+                  <div class="assistant-card">
+                    <div class="assistant-icon">✦</div>
+                    <div>
+                      <span>Smart assistant</span>
+                      <p>Warm synths, soft vocals, and a steady rhythm detected.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-number">01</p>
+              <div class="project-tags">
+                <span>AI / ML</span>
+                <span>Accessibility</span>
+                <span>Full Stack</span>
+              </div>
+              <h3>Music Genre Classifier<br />&amp; Smart Assistant</h3>
+              <p class="project-description">
+                An intelligent listening experience that identifies music genres
+                and translates sound into clear, accessible visual and text cues
+                for people who are deaf or hard of hearing.
+              </p>
+              <div class="project-meta">
+                <div><span>Role</span><strong>Product Developer</strong></div>
+                <div><span>Focus</span><strong>AI &amp; Accessibility</strong></div>
+              </div>
+              <a class="project-link" href="https://github.com/k1pcode" target="_blank" rel="noreferrer">
+                View project <span>↗</span>
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <section class="stack" id="stack" aria-labelledby="stack-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">02 / Toolkit</p>
+              <h2 id="stack-title">My stack</h2>
+            </div>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-item"><span>01</span><strong>Frontend</strong><p>JavaScript · React · HTML · CSS</p></div>
+            <div class="stack-item"><span>02</span><strong>Backend</strong><p>Python · APIs · Databases</p></div>
+            <div class="stack-item"><span>03</span><strong>AI &amp; Data</strong><p>Machine learning · Audio analysis</p></div>
+            <div class="stack-item"><span>04</span><strong>Workflow</strong><p>Git · GitHub · Linux</p></div>
+          </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+          <div class="about-label">
+            <p class="section-kicker">03 / About</p>
+          </div>
+          <div class="about-copy">
+            <h2 id="about-title">I turn complex ideas into simple, useful products.</h2>
+            <p>
+              I’m kipkosken, a full-stack developer based in Nairobi. I enjoy
+              working across the stack—from clean interfaces to intelligent
+              systems—and care deeply about building for people with real needs.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div>
+          <p class="footer-kicker">Have a project in mind?</p>
+          <h2>Let’s build something <span>great.</span></h2>
+        </div>
+        <a class="footer-contact" href="mailto:hello@kipkosken.dev">
+          <span>Get in touch</span>
+          <b>↗</b>
+        </a>
+      </footer>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
